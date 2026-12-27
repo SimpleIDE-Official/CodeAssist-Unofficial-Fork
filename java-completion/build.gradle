@@ -58,7 +58,7 @@ dependencies {
     // code generation
     api 'com.github.javaparser:javaparser-core:3.27.0'
     
-    implementation 'androidx.annotation:annotation:1.8.2'
+    implementation 'androidx.annotation:annotation:1.11.0'
 
     implementation project(path: ':common')
     implementation project(path: ':completion-api')
